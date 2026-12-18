@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Картридж · № 01 · Остров в кармане</title>
-<meta name="description" content="Первый номер «Картриджа» целиком посвящён Кохолинту. Под одной обложкой собрали прохождение, атлас и дневник игрока. А на странице 51 рассказываем, как в Nintendo придумали карманную «Зельду».">
+<meta name="description" content="В первом номере отправляемся на Кохолинт и знакомимся с историей Game Boy. Карту острова и девять планов подземелий собрали в отдельном атласе. Его можно раскрыть рядом с журналом.">
 <link rel="canonical" href="https://michirose.github.io/kartridzh/01/">
 <style>
 :root{--ink:#17233b;--paper:#fffcf0;--green:#006d6a;--red:#d43430;--gold:#ffdb37;--aqua:#2ad3d2}
@@ -53,22 +53,33 @@ nav [aria-current]{border-left:5px solid var(--gold);padding-left:17px}
 .pages a{min-width:41px;line-height:41px;text-align:center;border:1px solid var(--ink);font-weight:bold}
 .pages a[aria-current],.pages a:hover{background:var(--ink);color:var(--gold)}
 @media(max-width:390px){header .wrap{gap:6px}summary{gap:6px}header span{font-size:9px}}
+
+.edition{display:flex;gap:5px;padding:4px;background:#ede9d9;border-radius:3px;margin-bottom:13px}
+.edition button{flex:1;border:0;background:transparent;min-height:39px;padding:6px 3px;color:var(--ink);font:700 15px "Trebuchet MS",sans-serif;cursor:pointer}
+.edition [aria-pressed=true]{background:#fff;box-shadow:0 1px 3px #17233b30}
+.edition button:before{content:"";display:inline-block;vertical-align:middle;margin:-2px 9px 0 0;width:13px;height:13px;background:linear-gradient(90deg,#db3430 33%,#ecb61e 33% 66%,#008879 66%)}
+.edition button+button:before{background:linear-gradient(90deg,#111 33%,#777 33% 66%,#ccc 66%)}
+.files a{min-height:51px}
+@media(max-width:400px){.edition button{font-size:14px}.files a{font-size:14px}.files small{font-size:9px}}
 </style>
 <header><div class="wrap"><a class="home" href="../index.html" aria-label="Свежий выпуск"><svg role="img" aria-label="Картридж" viewBox="0 0 84 11" shape-rendering="crispEdges"><path d="M0 0h2v1H0ZM6 0h2v1H6ZM12 0h4v1H12ZM20 0h7v1H20ZM30 0h8v1H30ZM40 0h7v1H40ZM50 0h2v1H50ZM56 0h2v1H56ZM62 0h6v1H62ZM71 0h2v1H71ZM76 0h2v1H76ZM81 0h2v1H81ZM0 1h2v1H0ZM5 1h3v1H5ZM11 1h6v1H11ZM20 1h8v1H20ZM30 1h8v1H30ZM40 1h8v1H40ZM50 1h2v1H50ZM56 1h2v1H56ZM62 1h6v1H62ZM71 1h2v1H71ZM76 1h2v1H76ZM81 1h2v1H81ZM0 2h2v1H0ZM4 2h3v1H4ZM10 2h3v1H10ZM15 2h3v1H15ZM20 2h2v1H20ZM26 2h2v1H26ZM33 2h2v1H33ZM40 2h2v1H40ZM46 2h2v1H46ZM50 2h2v1H50ZM55 2h3v1H55ZM62 2h2v1H62ZM66 2h2v1H66ZM72 2h2v1H72ZM76 2h2v1H76ZM80 2h2v1H80ZM0 3h2v1H0ZM3 3h3v1H3ZM10 3h2v1H10ZM16 3h2v1H16ZM20 3h2v1H20ZM26 3h2v1H26ZM33 3h2v1H33ZM40 3h2v1H40ZM46 3h2v1H46ZM50 3h2v1H50ZM54 3h4v1H54ZM62 3h2v1H62ZM66 3h2v1H66ZM73 3h2v1H73ZM76 3h2v1H76ZM79 3h2v1H79ZM0 4h5v1H0ZM10 4h2v1H10ZM16 4h2v1H16ZM20 4h8v1H20ZM33 4h2v1H33ZM40 4h8v1H40ZM50 4h2v1H50ZM53 4h2v1H53ZM56 4h2v1H56ZM62 4h2v1H62ZM66 4h2v1H66ZM74 4h6v1H74ZM0 5h2v1H0ZM3 5h3v1H3ZM10 5h8v1H10ZM20 5h7v1H20ZM33 5h2v1H33ZM40 5h7v1H40ZM50 5h4v1H50ZM56 5h2v1H56ZM61 5h2v1H61ZM66 5h2v1H66ZM73 5h2v1H73ZM76 5h2v1H76ZM79 5h2v1H79ZM0 6h2v1H0ZM4 6h3v1H4ZM10 6h8v1H10ZM20 6h2v1H20ZM33 6h2v1H33ZM40 6h2v1H40ZM50 6h3v1H50ZM56 6h2v1H56ZM61 6h2v1H61ZM66 6h2v1H66ZM72 6h2v1H72ZM76 6h2v1H76ZM80 6h2v1H80ZM0 7h2v1H0ZM5 7h3v1H5ZM10 7h2v1H10ZM16 7h2v1H16ZM20 7h2v1H20ZM33 7h2v1H33ZM40 7h2v1H40ZM50 7h2v1H50ZM56 7h2v1H56ZM60 7h9v1H60ZM71 7h2v1H71ZM76 7h2v1H76ZM81 7h2v1H81ZM0 8h2v1H0ZM6 8h2v1H6ZM10 8h2v1H10ZM16 8h2v1H16ZM20 8h2v1H20ZM33 8h2v1H33ZM40 8h2v1H40ZM50 8h2v1H50ZM56 8h2v1H56ZM60 8h9v1H60ZM71 8h2v1H71ZM76 8h2v1H76ZM81 8h2v1H81ZM60 9h2v1H60ZM67 9h2v1H67Z" fill="#ea403b" transform="translate(1 1)"/><path d="M0 0h2v1H0ZM6 0h2v1H6ZM12 0h4v1H12ZM20 0h7v1H20ZM30 0h8v1H30ZM40 0h7v1H40ZM50 0h2v1H50ZM56 0h2v1H56ZM62 0h6v1H62ZM71 0h2v1H71ZM76 0h2v1H76ZM81 0h2v1H81ZM0 1h2v1H0ZM5 1h3v1H5ZM11 1h6v1H11ZM20 1h8v1H20ZM30 1h8v1H30ZM40 1h8v1H40ZM50 1h2v1H50ZM56 1h2v1H56ZM62 1h6v1H62ZM71 1h2v1H71ZM76 1h2v1H76ZM81 1h2v1H81ZM0 2h2v1H0ZM4 2h3v1H4ZM10 2h3v1H10ZM15 2h3v1H15ZM20 2h2v1H20ZM26 2h2v1H26ZM33 2h2v1H33ZM40 2h2v1H40ZM46 2h2v1H46ZM50 2h2v1H50ZM55 2h3v1H55ZM62 2h2v1H62ZM66 2h2v1H66ZM72 2h2v1H72ZM76 2h2v1H76ZM80 2h2v1H80ZM0 3h2v1H0ZM3 3h3v1H3ZM10 3h2v1H10ZM16 3h2v1H16ZM20 3h2v1H20ZM26 3h2v1H26ZM33 3h2v1H33ZM40 3h2v1H40ZM46 3h2v1H46ZM50 3h2v1H50ZM54 3h4v1H54ZM62 3h2v1H62ZM66 3h2v1H66ZM73 3h2v1H73ZM76 3h2v1H76ZM79 3h2v1H79ZM0 4h5v1H0ZM10 4h2v1H10ZM16 4h2v1H16ZM20 4h8v1H20ZM33 4h2v1H33ZM40 4h8v1H40ZM50 4h2v1H50ZM53 4h2v1H53ZM56 4h2v1H56ZM62 4h2v1H62ZM66 4h2v1H66ZM74 4h6v1H74ZM0 5h2v1H0ZM3 5h3v1H3ZM10 5h8v1H10ZM20 5h7v1H20ZM33 5h2v1H33ZM40 5h7v1H40ZM50 5h4v1H50ZM56 5h2v1H56ZM61 5h2v1H61ZM66 5h2v1H66ZM73 5h2v1H73ZM76 5h2v1H76ZM79 5h2v1H79ZM0 6h2v1H0ZM4 6h3v1H4ZM10 6h8v1H10ZM20 6h2v1H20ZM33 6h2v1H33ZM40 6h2v1H40ZM50 6h3v1H50ZM56 6h2v1H56ZM61 6h2v1H61ZM66 6h2v1H66ZM72 6h2v1H72ZM76 6h2v1H76ZM80 6h2v1H80ZM0 7h2v1H0ZM5 7h3v1H5ZM10 7h2v1H10ZM16 7h2v1H16ZM20 7h2v1H20ZM33 7h2v1H33ZM40 7h2v1H40ZM50 7h2v1H50ZM56 7h2v1H56ZM60 7h9v1H60ZM71 7h2v1H71ZM76 7h2v1H76ZM81 7h2v1H81ZM0 8h2v1H0ZM6 8h2v1H6ZM10 8h2v1H10ZM16 8h2v1H16ZM20 8h2v1H20ZM33 8h2v1H33ZM40 8h2v1H40ZM50 8h2v1H50ZM56 8h2v1H56ZM60 8h9v1H60ZM71 8h2v1H71ZM76 8h2v1H76ZM81 8h2v1H81ZM60 9h2v1H60ZM67 9h2v1H67Z" fill="#ffdb37"/></svg></a><details><summary><span>Архив выпусков</span></summary><nav aria-label="Выпуски журнала"><a href="../01/" aria-current="page"><b>№ 01</b><div><strong>Остров в кармане</strong><small>The Legend of Zelda: Link’s Awakening DX</small></div></a></nav></details></div></header>
 <main class="wrap">
 <figure>
-<button class="book" aria-label="Показать оборот"><img width="896" height="1270" alt="Обложка журнала «Картридж» № 01" src="../01/front.png"><img hidden width="896" height="1270" alt="Задняя обложка выпуска № 01" src="../01/back.png"></button>
+<button class="book" aria-label="Показать оборот"><img width="896" height="1270" alt="Обложка журнала «Картридж» № 01" src="front.png" data-col="front.png" data-bw="front-BW.png"><img hidden width="896" height="1270" alt="Задняя обложка выпуска № 01" src="back.png" data-col="back.png" data-bw="back-BW.png"></button>
 <button class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10a9 9 0 0 1 15-5l3 3m0-6v6h-6M21 14a9 9 0 0 1-15 5l-3-3m0 6v-6h6"/></svg><span aria-live="polite">Показать оборот</span></button></figure>
 <article>
 <div class="kicker"><b>Выпуск № 01</b><span>Декабрь 2026</span></div>
 <h1>Остров<br>в кармане</h1>
 <h2>The Legend of Zelda: Link’s Awakening DX</h2>
-<p>Первый номер «Картриджа» целиком посвящён Кохолинту. Под одной обложкой собрали прохождение, атлас и дневник игрока. А на странице 51 рассказываем, как в Nintendo придумали карманную «Зельду».</p>
+<p>В первом номере отправляемся на Кохолинт и знакомимся с историей Game Boy. Карту острова и девять планов подземелий собрали в отдельном атласе. Его можно раскрыть рядом с журналом.</p>
+<div class="edition" role="group" aria-label="Оформление выпуска">
+<button type="button" aria-pressed="true">Цветной</button><button type="button" aria-pressed="false">Чёрно-белый</button></div>
 <div class="files">
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Скачать журнал<small>А5 · 52 стр.</small></a>
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Под скрепку<small>А4 · 13 листов</small></a>
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6L9 3L15 6L22 3V18L15 21L9 18L2 21ZM9 3V18M15 6V21"/></svg>Карта Кохолинта<small>А4 · вкладыш</small></a>
-</div></article></main>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A5.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A5.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-BW-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Открыть журнал<small>А5 · 48 стр.</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Журнал под скрепку<small>А4 · 12 листов</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A5.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A5.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-BW-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Атлас Кохолинта<small>А5 · 12 стр.</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Атлас под скрепку<small>А4 · 3 листа</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6L9 3L15 6L22 3V18L15 21L9 18L2 21ZM9 3V18M15 6V21"/></svg>Карта Кохолинта<small>А4 · вкладыш</small></a></div></article></main>
 
 <footer><div class="wrap"><b>© «Картридж» · Юра Менщиков (MiChiRose)</b><span>Минск &nbsp; / &nbsp; 16.XII.2026</span></div></footer>
 <script>
@@ -78,4 +89,12 @@ book.onclick=flip.onclick=turn;
 const menu=document.querySelector('details');
 document.addEventListener('click',event=>{if(!menu.contains(event.target))menu.open=false});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+
+const modes=[...document.querySelectorAll('.edition button')];
+function setEdition(i){
+ modes.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ for(const a of document.querySelectorAll('.files a'))a.href=i?a.dataset.bw:a.dataset.col;
+ for(const img of document.querySelectorAll('.book img'))img.src=i?img.dataset.bw:img.dataset.col;
+}
+modes.forEach((b,i)=>b.addEventListener('click',()=>setEdition(i)));
 </script></html>
