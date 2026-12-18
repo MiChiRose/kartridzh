@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Картридж № 01 · Остров в кармане</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#253350;color:#fffcf0;font:700 16px/1.25 "Trebuchet MS",Arial,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#17233b;border-bottom:3px solid #2ad3d2;padding:8px 12px}
+nav,form,section,footer{display:flex;justify-content:center;align-items:center;gap:8px}
+nav{max-width:1000px;margin:auto;justify-content:space-between}
+a{color:inherit;text-decoration:none}
+nav>a{color:#ffdb37;padding:10px 2px}
+button,input,select{font:inherit;border-radius:3px;padding:8px;border:none;min-height:40px}
+button,select{background:#33466a;color:white;cursor:pointer;min-width:42px}
+button:hover,select:hover,button[aria-pressed=true]{background:#ffdb37;color:#17233b}
+button:disabled{opacity:.4;cursor:default}
+input{width:48px;text-align:center;background:#fffcf0;color:#17233b}
+:focus-visible{outline:3px solid #2ad3d2;outline-offset:2px}
+main{overflow:auto;padding:12px 0}
+figure{position:relative;margin:auto;width:min(100%,850px);box-shadow:0 5px 14px #0a102c88;background:#fffcf0}
+main.wide figure{width:max(1120px,100%)}
+img{display:block;width:100%;height:auto;color:#17233b}
+figure a{position:absolute}
+figure a:hover,figure a:focus-visible{outline:2px solid #00807a;outline-offset:-1px;background:#2ad3d232}
+footer{padding:4px 0 22px}footer a{color:#ffdb37;padding:8px}
+aside{text-align:center;padding:14px}
+@media(max-width:740px){nav{flex-wrap:wrap;gap:5px}form{order:3;flex-basis:100%;gap:12px}form button{flex:1;max-width:140px}header{padding:4px 8px}main{padding:5px 0}body{font-size:15px}section{gap:4px}select{max-width:38vw}}
+</style>
+<header><nav aria-label="Чтение выпуска">
+<a id="home" href="index.html">← № 01</a>
+<form><button type="button" id="prev" aria-label="Предыдущая страница">←</button>
+<input id="num" inputmode="numeric" aria-label="Страница" value="1" maxlength="3">
+<span id="total"></span><button type="button" id="next" aria-label="Следующая страница">→</button></form>
+<section><select id="part" aria-label="Что читать"><option>Журнал</option><option>Атлас</option></select>
+<button id="bw" aria-label="Чёрно-белая версия" aria-pressed="false">ЧБ</button>
+<button id="zoom" aria-label="Увеличить страницу" aria-pressed="false">＋</button></section>
+</nav></header>
+<aside hidden>Страница не загрузилась. Обнови вкладку или скачай PDF по ссылке ниже.</aside>
+<noscript>Для перелистывания нужен JavaScript. <a href="index.html">Скачать журнал</a></noscript>
+<main><figure><img width="1312" height="1860" alt="Страница выпуска № 01"><div></div></figure></main>
+<footer><a id="download">Скачать PDF · А5</a><a href="https://github.com/MiChiRose/kartridzh/issues/new?title=%D0%9A%D0%B0%D1%80%D1%82%D1%80%D0%B8%D0%B4%D0%B6%20%E2%84%96%2001%20%E2%80%94%20%D0%BE%D1%82%D0%B7%D1%8B%D0%B2">Оставить отзыв</a></footer>
+<script src="links.js"></script>
+<script src="../reader.js"></script>
+</html>

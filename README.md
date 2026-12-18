@@ -1,30 +1,56 @@
 <p align="center"><a href="https://michirose.github.io/kartridzh/"><img src="docs/kartridzh.svg" alt="Картридж · Игры нашего детства" width="100%"></a></p>
 
-<p align="center">Любительский журнал о любимых играх. Один выпуск — одна игра.</p>
+<p align="center">Любительский журнал об играх и приставках, с которыми мы росли.</p>
+<p align="center"><a href="https://michirose.github.io/kartridzh/"><b>Читать онлайн</b></a> · <a href="https://github.com/MiChiRose/kartridzh/releases">Скачать PDF</a> · <a href="https://github.com/MiChiRose/kartridzh/issues/new">Оставить отзыв</a></p>
+
+## № 02 · Поймать их всех!
+
+<a href="https://michirose.github.io/kartridzh/02/"><img src="docs/02/front.png" width="186" align="right" alt="Обложка выпуска № 02"></a>
+
+Вышел второй номер «Картриджа»! Под одной обложкой сразу две игры для Game Boy Advance — **Pokémon FireRed и LeafGreen**.
+
+Чем отличаются две версии? Как покемоны попали на наши телеэкраны? На 56 страницах мы путешествуем по Канто, вспоминаем историю приставки и листаем старую телепрограмму.
+
+У **Покедекса Канто** своя обложка и 20 страниц. Внутри — 151 вид покемонов, таблица атак и планы этажей. К номеру прилагаются карта Канто и вкладыш с таблицей обмена и кроссвордом.
+
+<a href="https://michirose.github.io/kartridzh/02/"><img width="252" src="docs/02/open.svg" alt="Открыть выпуск № 02"></a>
+
+[Цветной выпуск](https://michirose.github.io/kartridzh/02/) · [Чёрно-белый выпуск](https://michirose.github.io/kartridzh/02/?bw) · [Все PDF № 02](https://github.com/MiChiRose/kartridzh/releases/tag/issue-02)
+
+<br clear="all">
 
 ## № 01 · Остров в кармане
 
 <a href="https://michirose.github.io/kartridzh/01/"><img src="docs/01/front.png" width="186" align="right" alt="Обложка выпуска № 01"></a>
 
-Вышел первый номер «Картриджа»! Дебютный выпуск посвящён **The Legend of Zelda: Link’s Awakening DX** для Game Boy Color.
+Первый номер посвящён **The Legend of Zelda: Link’s Awakening DX** для Game Boy Color. Теперь весь комплект доступен в цветном и чёрно-белом исполнении.
 
-Когда-то Кохолинт помещался в кармане. Теперь его можно разложить на столе. К выпуску прилагается **атлас на 12 страниц** с картой острова и девятью планами подземелий.
+Когда-то Кохолинт помещался в кармане. Теперь его можно разложить на столе. На 12 страницах **атласа Кохолинта** собраны карта острова и девять планов подземелий. Есть и большая карта-вкладыш.
 
 В журнале 48 страниц. Вспоминаем историю Game Boy и Game Boy Color, ведём дневник путешествия и узнаём, как в Nintendo придумывали первую карманную «Зельду».
 
-[Цветной комплект](https://michirose.github.io/kartridzh/01/) · [Журнал для лазерного принтера](https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-BW-A4.pdf) · [Чёрно-белый атлас](https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-BW-A4.pdf)
-
 <a href="https://michirose.github.io/kartridzh/01/"><img width="252" src="docs/01/open.svg" alt="Открыть выпуск № 01"></a>
 
-[Скачать журнал и приложения](https://github.com/MiChiRose/kartridzh/releases/tag/issue-01)
+[Цветной выпуск](https://michirose.github.io/kartridzh/01/) · [Чёрно-белый выпуск](https://michirose.github.io/kartridzh/01/?bw) · [Все PDF № 01](https://github.com/MiChiRose/kartridzh/releases/tag/issue-01)
 
 <br clear="all">
 
 ## Архив выпусков
 
-| Номер | Игра | Дата | Скачать |
+| Номер | Читать онлайн | Приложение | Печать на А4 |
 | :--- | :--- | :--- | :--- |
-| [**№ 01 · Остров в кармане**](https://michirose.github.io/kartridzh/01/) | The Legend of Zelda: Link’s Awakening DX · Game Boy Color | Декабрь 2026 | [PDF и приложения](https://github.com/MiChiRose/kartridzh/releases/tag/issue-01) |
+| [№ 02 · Поймать их всех!](https://michirose.github.io/kartridzh/02/) | [56 страниц](https://michirose.github.io/kartridzh/02/read.html) | [Покедекс Канто](https://michirose.github.io/kartridzh/02/read.html#extra/1) | [14 + 5 листов](https://github.com/MiChiRose/kartridzh/releases/tag/issue-02) |
+| [№ 01 · Остров в кармане](https://michirose.github.io/kartridzh/01/) | [48 страниц](https://michirose.github.io/kartridzh/01/read.html) | [Атлас Кохолинта](https://michirose.github.io/kartridzh/01/read.html#extra/1) | [12 + 3 листа](https://github.com/MiChiRose/kartridzh/releases/tag/issue-01) |
+
+**Для чтения** открой журнал на сайте или скачай PDF формата А5. Оба номера можно читать без аккаунта GitHub.
+
+**Для печати** выбери цветной или чёрно-белый комплект. В файлах с пометкой **BW** светлые фоны и контрастные кадры для лазерного принтера. Журнал и приложение уже разложены под скрепку. Печатай их отдельно на А4 с переворотом по короткой стороне, в масштабе 100 %, без режима «Буклет». Вкладыши печатай с одной стороны.
+
+## Письма в редакцию
+
+Что хочется видеть в следующих номерах? Если заметил ошибку или плохо различимую картинку, напиши номер выпуска и страницу. Особенно интересно, как журнал получился на твоём принтере.
+
+[Оставить отзыв на GitHub](https://github.com/MiChiRose/kartridzh/issues/new) · Отзывы публичные. Для отправки нужен аккаунт GitHub.
 
 ---
 

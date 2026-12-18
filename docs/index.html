@@ -2,9 +2,10 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Картридж · № 01 · Остров в кармане</title>
-<meta name="description" content="В первом номере отправляемся на Кохолинт и знакомимся с историей Game Boy. Карту острова и девять планов подземелий собрали в отдельном атласе. Его можно раскрыть рядом с журналом.">
-<link rel="canonical" href="https://michirose.github.io/kartridzh/01/">
+<title>Картридж · № 02 · Поймать их всех!</title>
+<meta name="description" content="Путешествуем по Канто, сравниваем FireRed и LeafGreen и заглядываем в старую телепрограмму. В отдельном Покедексе — 151 вид покемонов, таблица атак и планы этажей. Цветная и чёрно-белая версии.">
+<meta property="og:image" content="https://michirose.github.io/kartridzh/02/front.png">
+<meta property="og:title" content="Картридж № 02 · Поймать их всех!">
 <style>
 :root{--ink:#17233b;--paper:#fffcf0;--green:#006d6a;--red:#d43430;--gold:#ffdb37;--aqua:#2ad3d2}
 *{box-sizing:border-box} body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.5 "Trebuchet MS",Arial,sans-serif;min-height:100svh;display:flex;flex-direction:column}
@@ -29,10 +30,10 @@ h2{text-wrap:balance;font:bold clamp(17px,1.5vw,21px)/1.3 Georgia,serif;margin:0
 p{font-size:18px;line-height:1.5;margin:19px 0 25px;max-width:47ch;text-wrap:pretty}
 a{color:inherit;text-decoration:none}.files{display:grid;border-bottom:2px solid var(--ink)}
 .files a{display:flex;align-items:center;gap:13px;min-height:62px;padding:10px 13px;border-top:1px solid #bcbdb1;font-size:18px;font-weight:bold;transition:background .18s}
-.files a:first-child{background:var(--ink);border-color:var(--ink);color:white}.files small{margin-left:auto;white-space:nowrap;letter-spacing:.25px;font-size:11px}
+.files a.primary{background:var(--ink);border-color:var(--ink);color:white}.files small{margin-left:auto;white-space:nowrap;letter-spacing:.25px;font-size:11px}
 .files svg{width:22px;height:22px;flex-shrink:0;color:var(--green)}
-.files a:first-child svg,.files a:first-child small{color:var(--gold)}
-.files a:hover{background:#f2e6b5}.files a:first-child:hover{background:var(--green)}
+.files a.primary svg,.files a.primary small{color:var(--gold)}
+.files a:hover{background:#f2e6b5}.files a.primary:hover{background:var(--green)}
 footer{border-top:1px solid #cecbbb;color:#465162;background:#f5f1df;letter-spacing:.5px;font-size:11px}
 footer .wrap{min-height:65px}footer b{text-transform:none;font:700 15px "Trebuchet MS",sans-serif}
 @media(max-width:880px){main.wrap{gap:4%;grid-template-columns:43% 1fr}.files a{font-size:16px;padding:10px 8px;gap:8px}.files small{font-size:10px}p{font-size:16px}}
@@ -53,7 +54,7 @@ nav [aria-current]{border-left:5px solid var(--gold);padding-left:17px}
 .pages a{min-width:41px;line-height:41px;text-align:center;border:1px solid var(--ink);font-weight:bold}
 .pages a[aria-current],.pages a:hover{background:var(--ink);color:var(--gold)}
 @media(max-width:390px){header .wrap{gap:6px}summary{gap:6px}header span{font-size:9px}}
-
+article{container-type:inline-size;min-width:0}@media(max-width:720px){article{width:100%}}article h1{font-size:min(12.4cqw,76px)}@media(max-width:360px){.files a{font-size:14px;gap:5px}}
 .edition{display:flex;gap:5px;padding:4px;background:#ede9d9;border-radius:3px;margin-bottom:13px}
 .edition button{flex:1;border:0;background:transparent;min-height:39px;padding:6px 3px;color:var(--ink);font:700 15px "Trebuchet MS",sans-serif;cursor:pointer}
 .edition [aria-pressed=true]{background:#fff;box-shadow:0 1px 3px #17233b30}
@@ -61,40 +62,65 @@ nav [aria-current]{border-left:5px solid var(--gold);padding-left:17px}
 .edition button+button:before{background:linear-gradient(90deg,#111 33%,#777 33% 66%,#ccc 66%)}
 .files a{min-height:51px}
 @media(max-width:400px){.edition button{font-size:14px}.files a{font-size:14px}.files small{font-size:9px}}
-</style>
-<header><div class="wrap"><a class="home" href="index.html" aria-label="Свежий выпуск"><svg role="img" aria-label="Картридж" viewBox="0 0 84 11" shape-rendering="crispEdges"><path d="M0 0h2v1H0ZM6 0h2v1H6ZM12 0h4v1H12ZM20 0h7v1H20ZM30 0h8v1H30ZM40 0h7v1H40ZM50 0h2v1H50ZM56 0h2v1H56ZM62 0h6v1H62ZM71 0h2v1H71ZM76 0h2v1H76ZM81 0h2v1H81ZM0 1h2v1H0ZM5 1h3v1H5ZM11 1h6v1H11ZM20 1h8v1H20ZM30 1h8v1H30ZM40 1h8v1H40ZM50 1h2v1H50ZM56 1h2v1H56ZM62 1h6v1H62ZM71 1h2v1H71ZM76 1h2v1H76ZM81 1h2v1H81ZM0 2h2v1H0ZM4 2h3v1H4ZM10 2h3v1H10ZM15 2h3v1H15ZM20 2h2v1H20ZM26 2h2v1H26ZM33 2h2v1H33ZM40 2h2v1H40ZM46 2h2v1H46ZM50 2h2v1H50ZM55 2h3v1H55ZM62 2h2v1H62ZM66 2h2v1H66ZM72 2h2v1H72ZM76 2h2v1H76ZM80 2h2v1H80ZM0 3h2v1H0ZM3 3h3v1H3ZM10 3h2v1H10ZM16 3h2v1H16ZM20 3h2v1H20ZM26 3h2v1H26ZM33 3h2v1H33ZM40 3h2v1H40ZM46 3h2v1H46ZM50 3h2v1H50ZM54 3h4v1H54ZM62 3h2v1H62ZM66 3h2v1H66ZM73 3h2v1H73ZM76 3h2v1H76ZM79 3h2v1H79ZM0 4h5v1H0ZM10 4h2v1H10ZM16 4h2v1H16ZM20 4h8v1H20ZM33 4h2v1H33ZM40 4h8v1H40ZM50 4h2v1H50ZM53 4h2v1H53ZM56 4h2v1H56ZM62 4h2v1H62ZM66 4h2v1H66ZM74 4h6v1H74ZM0 5h2v1H0ZM3 5h3v1H3ZM10 5h8v1H10ZM20 5h7v1H20ZM33 5h2v1H33ZM40 5h7v1H40ZM50 5h4v1H50ZM56 5h2v1H56ZM61 5h2v1H61ZM66 5h2v1H66ZM73 5h2v1H73ZM76 5h2v1H76ZM79 5h2v1H79ZM0 6h2v1H0ZM4 6h3v1H4ZM10 6h8v1H10ZM20 6h2v1H20ZM33 6h2v1H33ZM40 6h2v1H40ZM50 6h3v1H50ZM56 6h2v1H56ZM61 6h2v1H61ZM66 6h2v1H66ZM72 6h2v1H72ZM76 6h2v1H76ZM80 6h2v1H80ZM0 7h2v1H0ZM5 7h3v1H5ZM10 7h2v1H10ZM16 7h2v1H16ZM20 7h2v1H20ZM33 7h2v1H33ZM40 7h2v1H40ZM50 7h2v1H50ZM56 7h2v1H56ZM60 7h9v1H60ZM71 7h2v1H71ZM76 7h2v1H76ZM81 7h2v1H81ZM0 8h2v1H0ZM6 8h2v1H6ZM10 8h2v1H10ZM16 8h2v1H16ZM20 8h2v1H20ZM33 8h2v1H33ZM40 8h2v1H40ZM50 8h2v1H50ZM56 8h2v1H56ZM60 8h9v1H60ZM71 8h2v1H71ZM76 8h2v1H76ZM81 8h2v1H81ZM60 9h2v1H60ZM67 9h2v1H67Z" fill="#ea403b" transform="translate(1 1)"/><path d="M0 0h2v1H0ZM6 0h2v1H6ZM12 0h4v1H12ZM20 0h7v1H20ZM30 0h8v1H30ZM40 0h7v1H40ZM50 0h2v1H50ZM56 0h2v1H56ZM62 0h6v1H62ZM71 0h2v1H71ZM76 0h2v1H76ZM81 0h2v1H81ZM0 1h2v1H0ZM5 1h3v1H5ZM11 1h6v1H11ZM20 1h8v1H20ZM30 1h8v1H30ZM40 1h8v1H40ZM50 1h2v1H50ZM56 1h2v1H56ZM62 1h6v1H62ZM71 1h2v1H71ZM76 1h2v1H76ZM81 1h2v1H81ZM0 2h2v1H0ZM4 2h3v1H4ZM10 2h3v1H10ZM15 2h3v1H15ZM20 2h2v1H20ZM26 2h2v1H26ZM33 2h2v1H33ZM40 2h2v1H40ZM46 2h2v1H46ZM50 2h2v1H50ZM55 2h3v1H55ZM62 2h2v1H62ZM66 2h2v1H66ZM72 2h2v1H72ZM76 2h2v1H76ZM80 2h2v1H80ZM0 3h2v1H0ZM3 3h3v1H3ZM10 3h2v1H10ZM16 3h2v1H16ZM20 3h2v1H20ZM26 3h2v1H26ZM33 3h2v1H33ZM40 3h2v1H40ZM46 3h2v1H46ZM50 3h2v1H50ZM54 3h4v1H54ZM62 3h2v1H62ZM66 3h2v1H66ZM73 3h2v1H73ZM76 3h2v1H76ZM79 3h2v1H79ZM0 4h5v1H0ZM10 4h2v1H10ZM16 4h2v1H16ZM20 4h8v1H20ZM33 4h2v1H33ZM40 4h8v1H40ZM50 4h2v1H50ZM53 4h2v1H53ZM56 4h2v1H56ZM62 4h2v1H62ZM66 4h2v1H66ZM74 4h6v1H74ZM0 5h2v1H0ZM3 5h3v1H3ZM10 5h8v1H10ZM20 5h7v1H20ZM33 5h2v1H33ZM40 5h7v1H40ZM50 5h4v1H50ZM56 5h2v1H56ZM61 5h2v1H61ZM66 5h2v1H66ZM73 5h2v1H73ZM76 5h2v1H76ZM79 5h2v1H79ZM0 6h2v1H0ZM4 6h3v1H4ZM10 6h8v1H10ZM20 6h2v1H20ZM33 6h2v1H33ZM40 6h2v1H40ZM50 6h3v1H50ZM56 6h2v1H56ZM61 6h2v1H61ZM66 6h2v1H66ZM72 6h2v1H72ZM76 6h2v1H76ZM80 6h2v1H80ZM0 7h2v1H0ZM5 7h3v1H5ZM10 7h2v1H10ZM16 7h2v1H16ZM20 7h2v1H20ZM33 7h2v1H33ZM40 7h2v1H40ZM50 7h2v1H50ZM56 7h2v1H56ZM60 7h9v1H60ZM71 7h2v1H71ZM76 7h2v1H76ZM81 7h2v1H81ZM0 8h2v1H0ZM6 8h2v1H6ZM10 8h2v1H10ZM16 8h2v1H16ZM20 8h2v1H20ZM33 8h2v1H33ZM40 8h2v1H40ZM50 8h2v1H50ZM56 8h2v1H56ZM60 8h9v1H60ZM71 8h2v1H71ZM76 8h2v1H76ZM81 8h2v1H81ZM60 9h2v1H60ZM67 9h2v1H67Z" fill="#ffdb37"/></svg></a><details><summary><span>Архив выпусков</span></summary><nav aria-label="Выпуски журнала"><a href="01/" aria-current="page"><b>№ 01</b><div><strong>Остров в кармане</strong><small>The Legend of Zelda: Link’s Awakening DX</small></div></a></nav></details></div></header>
+
+.read{display:grid;grid-template-columns:1.3fr 1fr;gap:3px}
+.read a{display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;background:var(--ink);color:white;font-weight:bold;padding:14px 6px}
+.read a:hover{background:var(--green)}.read svg{width:23px;color:var(--gold)}
+.label{display:flex;align-items:baseline;justify-content:space-between;margin:20px 0 8px;gap:10px;font-size:14px;color:var(--green)}
+.label b{letter-spacing:.07em;text-transform:uppercase;font-size:13px}
+.label a,.talk a{text-decoration:underline;text-underline-offset:3px}
+.talk{margin:8px auto 32px;max-width:90%;text-align:center;font-size:15px}
+.talk a{font-weight:bold;color:var(--green)}
+.pages{margin:0 auto 12px}
+main.wrap{padding:38px 0;row-gap:24px}
+.files a{min-height:44px;padding-block:7px;font-size:16px}
+article h1{font-size:min(11.8cqw,67px);margin:15px 0 10px}
+article p{font-size:17px;margin:13px 0 17px}
+@media(max-width:880px){.files a,.read a{font-size:14px}.label{font-size:13px}.read a{gap:5px}.read svg{width:18px}}
+@media(max-width:400px){.read svg{display:none}.read a,.files a{font-size:13px}.files small{max-width:80px}article p{font-size:16px}}
+.tips summary{padding:0;gap:6px}.tips summary:after{border-color:var(--green);border-width:0 2px 2px 0;width:5px;height:5px}.tips summary:hover{color:var(--ink)}.tips div{position:absolute;left:0;right:0;margin-top:6px;padding:15px;background:var(--paper);color:var(--ink);border:2px solid var(--green);box-shadow:4px 5px 0 #17233b26;font-size:16px;z-index:2}article{position:relative}</style>
+<header><div class="wrap"><a class="home" href="./" aria-label="Свежий выпуск"><svg role="img" aria-label="Картридж" viewBox="0 0 84 11" shape-rendering="crispEdges"><path d="M0 0h2v1H0ZM6 0h2v1H6ZM12 0h4v1H12ZM20 0h7v1H20ZM30 0h8v1H30ZM40 0h7v1H40ZM50 0h2v1H50ZM56 0h2v1H56ZM62 0h6v1H62ZM71 0h2v1H71ZM76 0h2v1H76ZM81 0h2v1H81ZM0 1h2v1H0ZM5 1h3v1H5ZM11 1h6v1H11ZM20 1h8v1H20ZM30 1h8v1H30ZM40 1h8v1H40ZM50 1h2v1H50ZM56 1h2v1H56ZM62 1h6v1H62ZM71 1h2v1H71ZM76 1h2v1H76ZM81 1h2v1H81ZM0 2h2v1H0ZM4 2h3v1H4ZM10 2h3v1H10ZM15 2h3v1H15ZM20 2h2v1H20ZM26 2h2v1H26ZM33 2h2v1H33ZM40 2h2v1H40ZM46 2h2v1H46ZM50 2h2v1H50ZM55 2h3v1H55ZM62 2h2v1H62ZM66 2h2v1H66ZM72 2h2v1H72ZM76 2h2v1H76ZM80 2h2v1H80ZM0 3h2v1H0ZM3 3h3v1H3ZM10 3h2v1H10ZM16 3h2v1H16ZM20 3h2v1H20ZM26 3h2v1H26ZM33 3h2v1H33ZM40 3h2v1H40ZM46 3h2v1H46ZM50 3h2v1H50ZM54 3h4v1H54ZM62 3h2v1H62ZM66 3h2v1H66ZM73 3h2v1H73ZM76 3h2v1H76ZM79 3h2v1H79ZM0 4h5v1H0ZM10 4h2v1H10ZM16 4h2v1H16ZM20 4h8v1H20ZM33 4h2v1H33ZM40 4h8v1H40ZM50 4h2v1H50ZM53 4h2v1H53ZM56 4h2v1H56ZM62 4h2v1H62ZM66 4h2v1H66ZM74 4h6v1H74ZM0 5h2v1H0ZM3 5h3v1H3ZM10 5h8v1H10ZM20 5h7v1H20ZM33 5h2v1H33ZM40 5h7v1H40ZM50 5h4v1H50ZM56 5h2v1H56ZM61 5h2v1H61ZM66 5h2v1H66ZM73 5h2v1H73ZM76 5h2v1H76ZM79 5h2v1H79ZM0 6h2v1H0ZM4 6h3v1H4ZM10 6h8v1H10ZM20 6h2v1H20ZM33 6h2v1H33ZM40 6h2v1H40ZM50 6h3v1H50ZM56 6h2v1H56ZM61 6h2v1H61ZM66 6h2v1H66ZM72 6h2v1H72ZM76 6h2v1H76ZM80 6h2v1H80ZM0 7h2v1H0ZM5 7h3v1H5ZM10 7h2v1H10ZM16 7h2v1H16ZM20 7h2v1H20ZM33 7h2v1H33ZM40 7h2v1H40ZM50 7h2v1H50ZM56 7h2v1H56ZM60 7h9v1H60ZM71 7h2v1H71ZM76 7h2v1H76ZM81 7h2v1H81ZM0 8h2v1H0ZM6 8h2v1H6ZM10 8h2v1H10ZM16 8h2v1H16ZM20 8h2v1H20ZM33 8h2v1H33ZM40 8h2v1H40ZM50 8h2v1H50ZM56 8h2v1H56ZM60 8h9v1H60ZM71 8h2v1H71ZM76 8h2v1H76ZM81 8h2v1H81ZM60 9h2v1H60ZM67 9h2v1H67Z" fill="#ea403b" transform="translate(1 1)"/><path d="M0 0h2v1H0ZM6 0h2v1H6ZM12 0h4v1H12ZM20 0h7v1H20ZM30 0h8v1H30ZM40 0h7v1H40ZM50 0h2v1H50ZM56 0h2v1H56ZM62 0h6v1H62ZM71 0h2v1H71ZM76 0h2v1H76ZM81 0h2v1H81ZM0 1h2v1H0ZM5 1h3v1H5ZM11 1h6v1H11ZM20 1h8v1H20ZM30 1h8v1H30ZM40 1h8v1H40ZM50 1h2v1H50ZM56 1h2v1H56ZM62 1h6v1H62ZM71 1h2v1H71ZM76 1h2v1H76ZM81 1h2v1H81ZM0 2h2v1H0ZM4 2h3v1H4ZM10 2h3v1H10ZM15 2h3v1H15ZM20 2h2v1H20ZM26 2h2v1H26ZM33 2h2v1H33ZM40 2h2v1H40ZM46 2h2v1H46ZM50 2h2v1H50ZM55 2h3v1H55ZM62 2h2v1H62ZM66 2h2v1H66ZM72 2h2v1H72ZM76 2h2v1H76ZM80 2h2v1H80ZM0 3h2v1H0ZM3 3h3v1H3ZM10 3h2v1H10ZM16 3h2v1H16ZM20 3h2v1H20ZM26 3h2v1H26ZM33 3h2v1H33ZM40 3h2v1H40ZM46 3h2v1H46ZM50 3h2v1H50ZM54 3h4v1H54ZM62 3h2v1H62ZM66 3h2v1H66ZM73 3h2v1H73ZM76 3h2v1H76ZM79 3h2v1H79ZM0 4h5v1H0ZM10 4h2v1H10ZM16 4h2v1H16ZM20 4h8v1H20ZM33 4h2v1H33ZM40 4h8v1H40ZM50 4h2v1H50ZM53 4h2v1H53ZM56 4h2v1H56ZM62 4h2v1H62ZM66 4h2v1H66ZM74 4h6v1H74ZM0 5h2v1H0ZM3 5h3v1H3ZM10 5h8v1H10ZM20 5h7v1H20ZM33 5h2v1H33ZM40 5h7v1H40ZM50 5h4v1H50ZM56 5h2v1H56ZM61 5h2v1H61ZM66 5h2v1H66ZM73 5h2v1H73ZM76 5h2v1H76ZM79 5h2v1H79ZM0 6h2v1H0ZM4 6h3v1H4ZM10 6h8v1H10ZM20 6h2v1H20ZM33 6h2v1H33ZM40 6h2v1H40ZM50 6h3v1H50ZM56 6h2v1H56ZM61 6h2v1H61ZM66 6h2v1H66ZM72 6h2v1H72ZM76 6h2v1H76ZM80 6h2v1H80ZM0 7h2v1H0ZM5 7h3v1H5ZM10 7h2v1H10ZM16 7h2v1H16ZM20 7h2v1H20ZM33 7h2v1H33ZM40 7h2v1H40ZM50 7h2v1H50ZM56 7h2v1H56ZM60 7h9v1H60ZM71 7h2v1H71ZM76 7h2v1H76ZM81 7h2v1H81ZM0 8h2v1H0ZM6 8h2v1H6ZM10 8h2v1H10ZM16 8h2v1H16ZM20 8h2v1H20ZM33 8h2v1H33ZM40 8h2v1H40ZM50 8h2v1H50ZM56 8h2v1H56ZM60 8h9v1H60ZM71 8h2v1H71ZM76 8h2v1H76ZM81 8h2v1H81ZM60 9h2v1H60ZM67 9h2v1H67Z" fill="#ffdb37"/></svg></a><details><summary><span>Архив выпусков</span></summary><nav aria-label="Выпуски журнала"><a href="02/" aria-current="page"><b>№ 02</b><div><strong>Поймать их всех!</strong><small>Pokémon FireRed &amp; LeafGreen</small></div></a><a href="01/"><b>№ 01</b><div><strong>Остров в кармане</strong><small>The Legend of Zelda: Link’s Awakening DX</small></div></a></nav></details></div></header>
 <main class="wrap">
 <figure>
-<button class="book" aria-label="Показать оборот"><img width="896" height="1270" alt="Обложка журнала «Картридж» № 01" src="01/front.png" data-col="01/front.png" data-bw="01/front-BW.png"><img hidden width="896" height="1270" alt="Задняя обложка выпуска № 01" src="01/back.png" data-col="01/back.png" data-bw="01/back-BW.png"></button>
+<button class="book" aria-label="Показать оборот"><img width="896" height="1270" alt="Обложка журнала «Картридж» № 02" src="02/front.png" data-col="02/front.png" data-bw="02/front-BW.png"><img hidden width="896" height="1270" alt="Задняя обложка выпуска № 02" src="02/back.png" data-col="02/back.png" data-bw="02/back-BW.png"></button>
 <button class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10a9 9 0 0 1 15-5l3 3m0-6v6h-6M21 14a9 9 0 0 1-15 5l-3-3m0 6v-6h6"/></svg><span aria-live="polite">Показать оборот</span></button></figure>
 <article>
-<div class="kicker"><b>Выпуск № 01</b><span>Декабрь 2026</span></div>
-<h1>Остров<br>в кармане</h1>
-<h2>The Legend of Zelda: Link’s Awakening DX</h2>
-<p>В первом номере отправляемся на Кохолинт и знакомимся с историей Game Boy. Карту острова и девять планов подземелий собрали в отдельном атласе. Его можно раскрыть рядом с журналом.</p>
+<div class="kicker"><b>Выпуск № 02</b><span>Декабрь 2026</span></div>
+<h1>Поймать<br>их всех!</h1>
+<h2>Pokémon FireRed &amp; LeafGreen</h2>
+<p>Путешествуем по Канто, сравниваем FireRed и LeafGreen и заглядываем в старую телепрограмму. В отдельном Покедексе — 151 вид покемонов, таблица атак и планы этажей.</p>
 <div class="edition" role="group" aria-label="Оформление выпуска">
 <button type="button" aria-pressed="true">Цветной</button><button type="button" aria-pressed="false">Чёрно-белый</button></div>
+<div class="read">
+<a href="02/read.html" data-col="02/read.html" data-bw="02/read.html#journal-BW/1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Читать онлайн</a>
+<a href="02/read.html#extra/1" data-col="02/read.html#extra/1" data-bw="02/read.html#extra-BW/1">Покедекс онлайн</a></div>
+<div class="label"><b>Скачать PDF</b><details class="tips"><summary>Как печатать</summary><div>Журнал и приложение печатай отдельно на А4. Выбери альбомную ориентацию, масштаб 100 % и двустороннюю печать с переворотом по короткой стороне. Режим «Буклет» выключи. Карту печатай на одной стороне А4 в книжной ориентации. Вкладыш с кроссвордом — в альбомной.</div></details></div>
 <div class="files">
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A5.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A5.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-BW-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Открыть журнал<small>А5 · 48 стр.</small></a>
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Kartridzh-01-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Журнал под скрепку<small>А4 · 12 листов</small></a>
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A5.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A5.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-BW-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Атлас Кохолинта<small>А5 · 12 стр.</small></a>
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-Atlas-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Атлас под скрепку<small>А4 · 3 листа</small></a>
-<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-01/Koholint-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6L9 3L15 6L22 3V18L15 21L9 18L2 21ZM9 3V18M15 6V21"/></svg>Карта Кохолинта<small>А4 · вкладыш</small></a></div></article></main>
-
-<footer><div class="wrap"><b>© «Картридж» · Юра Менщиков (MiChiRose)</b><span>Минск &nbsp; / &nbsp; 16.XII.2026</span></div></footer>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-A5.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-A5.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-BW-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Журнал<small>А5 · 56 стр.</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Журнал под скрепку<small>А4 · 14 листов</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Pokedex-Kanto-A5.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Pokedex-Kanto-A5.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Pokedex-Kanto-BW-A5.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Покедекс Канто<small>А5 · 20 стр.</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Pokedex-Kanto-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Pokedex-Kanto-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Pokedex-Kanto-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8V3H18V8M6 17H2V8H22V17H18M6 14H18V21H6ZM17 11H19"/></svg>Покедекс под скрепку<small>А4 · 5 листов</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kanto-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kanto-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kanto-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6L9 3L15 6L22 3V18L15 21L9 18L2 21ZM9 3V18M15 6V21"/></svg>Карта Канто<small>А4 · вкладыш</small></a>
+<a href="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-Bonus-A4.pdf" data-col="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-Bonus-A4.pdf" data-bw="https://github.com/MiChiRose/kartridzh/releases/download/issue-02/Kartridzh-02-Bonus-BW-A4.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3H21V21H3ZM9 3V21M15 3V21M3 9H21M3 15H21"/></svg>Обмен и кроссворд<small>А4 · вкладыш</small></a></div></article></main>
+<div class="pages" role="navigation" aria-label="Номера журнала"><a href="01/">01</a><a href="02/" aria-current="page">02</a></div>
+<div class="talk"><a href="https://github.com/MiChiRose/kartridzh/issues/new?title=%D0%9A%D0%B0%D1%80%D1%82%D1%80%D0%B8%D0%B4%D0%B6%20%E2%84%96%2002%20%E2%80%94%20%D0%BE%D1%82%D0%B7%D1%8B%D0%B2">Оставить отзыв о № 02</a> · понадобится аккаунт GitHub</div>
+<footer><div class="wrap"><b>© «Картридж» · Юра Менщиков (MiChiRose)</b><span>Минск &nbsp; / &nbsp; 17.XII.2026</span></div></footer>
 <script>
 const book=document.querySelector('.book'),flip=document.querySelector('.flip'),[face,back]=book.children;
 function turn(){face.hidden=!face.hidden;back.hidden=!face.hidden;const caption=face.hidden?'Показать обложку':'Показать оборот';book.setAttribute('aria-label',caption);flip.querySelector('span').textContent=caption}
 book.onclick=flip.onclick=turn;
-const menu=document.querySelector('details');
+for(const menu of document.querySelectorAll('details')){
 document.addEventListener('click',event=>{if(!menu.contains(event.target))menu.open=false});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
 
+}
 const modes=[...document.querySelectorAll('.edition button')];
 function setEdition(i){
  modes.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
- for(const a of document.querySelectorAll('.files a'))a.href=i?a.dataset.bw:a.dataset.col;
+ for(const a of document.querySelectorAll('a[data-bw]'))a.href=i?a.dataset.bw:a.dataset.col;
  for(const img of document.querySelectorAll('.book img'))img.src=i?img.dataset.bw:img.dataset.col;
 }
 modes.forEach((b,i)=>b.addEventListener('click',()=>setEdition(i)));
+setEdition(Number(new URLSearchParams(location.search).has('bw')));
+modes.forEach((b,i)=>b.addEventListener('click',()=>history.replaceState(null,'',location.pathname+(i?'?bw':''))));
 </script></html>
