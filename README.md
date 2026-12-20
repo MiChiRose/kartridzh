@@ -3,11 +3,27 @@
 <p align="center">Любительский журнал об играх и приставках, с которыми мы росли.</p>
 <p align="center"><a href="https://michirose.github.io/kartridzh/"><b>Читать онлайн</b></a> · <a href="https://github.com/MiChiRose/kartridzh/releases">Скачать PDF</a> · <a href="https://github.com/MiChiRose/kartridzh/issues/new">Оставить отзыв</a></p>
 
+## № 04 · Выше звёзд!
+
+<a href="https://michirose.github.io/kartridzh/04/"><img src="docs/04/front.png" width="186" align="right" alt="Обложка выпуска № 04"></a>
+
+В четвёртом «Картридже» играем в **Super Mario Galaxy** на Nintendo Wii.
+
+На одной планете можно обежать весь мир за пару секунд. А вот чтобы облететь все галактики, пригодится блокнот. Мы сделали свой — **звёздный атлас** на 24 страницы. В нём можно отмечать каждую из 120 звёзд.
+
+В самом журнале 48 страниц. Между главами прохождения рассказываем, откуда у Wii пульт и как записывали музыку для игры. Для тех, у кого под рукой карандаш, есть лабиринт, зеркальная мозаика и задача с билетами.
+
+<a href="https://michirose.github.io/kartridzh/04/"><img width="252" src="docs/04/open.svg" alt="Открыть выпуск № 04"></a>
+
+[Цветной выпуск](https://michirose.github.io/kartridzh/04/) · [Чёрно-белый выпуск](https://michirose.github.io/kartridzh/04/?bw) · [Все PDF № 04](https://github.com/MiChiRose/kartridzh/releases/tag/issue-04)
+
+<br clear="all">
+
 ## № 03 · Ветер приключений
 
 <a href="https://michirose.github.io/kartridzh/03/"><img src="docs/03/front.png" width="186" align="right" alt="Обложка выпуска № 03"></a>
 
-Вышел третий номер «Картриджа»! Поднимаем парус в **The Legend of Zelda: The Wind Waker** для Nintendo GameCube.
+В третьем номере поднимаем парус в **The Legend of Zelda: The Wind Waker** для Nintendo GameCube.
 
 Стоит заметить на горизонте незнакомую башню, и вот ты уже полчаса плывёшь совсем в другую сторону. Такие крюки мы записываем в судовой журнал. А ещё мы выяснили, как художники Nintendo рисовали море и зачем к GameCube подключали Game Boy Advance.
 
@@ -55,6 +71,7 @@
 
 | Номер | Читать онлайн | Приложение | Печать на А4 |
 | :--- | :--- | :--- | :--- |
+| [№ 04 · Выше звёзд!](https://michirose.github.io/kartridzh/04/) | [48 страниц](https://michirose.github.io/kartridzh/04/read.html) | [Звёздный атлас](https://michirose.github.io/kartridzh/04/read.html#extra/1) | [12 + 6 листов](https://github.com/MiChiRose/kartridzh/releases/tag/issue-04) |
 | [№ 03 · Ветер приключений](https://michirose.github.io/kartridzh/03/) | [48 страниц](https://michirose.github.io/kartridzh/03/read.html) | [Морской атлас](https://michirose.github.io/kartridzh/03/read.html#extra/1) | [12 + 4 листа](https://github.com/MiChiRose/kartridzh/releases/tag/issue-03) |
 | [№ 02 · Поймать их всех!](https://michirose.github.io/kartridzh/02/) | [56 страниц](https://michirose.github.io/kartridzh/02/read.html) | [Покедекс Канто](https://michirose.github.io/kartridzh/02/read.html#extra/1) | [14 + 5 листов](https://github.com/MiChiRose/kartridzh/releases/tag/issue-02) |
 | [№ 01 · Остров в кармане](https://michirose.github.io/kartridzh/01/) | [48 страниц](https://michirose.github.io/kartridzh/01/read.html) | [Атлас Кохолинта](https://michirose.github.io/kartridzh/01/read.html#extra/1) | [12 + 3 листа](https://github.com/MiChiRose/kartridzh/releases/tag/issue-01) |

@@ -1,7 +1,7 @@
 'use strict';
 const $ = s => document.querySelector(s);
 const issue = location.pathname.split('/').at(-2);
-const books = ['Kartridzh-'+issue, {'01':'Koholint-Atlas','02':'Pokedex-Kanto','03':'Sea-Atlas'}[issue]];
+const books = ['Kartridzh-'+issue, {'01':'Koholint-Atlas','02':'Pokedex-Kanto','03':'Sea-Atlas','04':'Star-Atlas'}[issue]];
 const number = $('#num'), part = $('#part'), photo = $('img'), screen = $('main');
 let section, current, mono;
 function link(i, p, bw=mono) {
