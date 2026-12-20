@@ -3,11 +3,27 @@
 <p align="center">Любительский журнал об играх и приставках, с которыми мы росли.</p>
 <p align="center"><a href="https://michirose.github.io/kartridzh/"><b>Читать онлайн</b></a> · <a href="https://github.com/MiChiRose/kartridzh/releases">Скачать PDF</a> · <a href="https://github.com/MiChiRose/kartridzh/issues/new">Оставить отзыв</a></p>
 
+## № 03 · Ветер приключений
+
+<a href="https://michirose.github.io/kartridzh/03/"><img src="docs/03/front.png" width="186" align="right" alt="Обложка выпуска № 03"></a>
+
+Вышел третий номер «Картриджа»! Поднимаем парус в **The Legend of Zelda: The Wind Waker** для Nintendo GameCube.
+
+Стоит заметить на горизонте незнакомую башню, и вот ты уже полчаса плывёшь совсем в другую сторону. Такие крюки мы записываем в судовой журнал. А ещё мы выяснили, как художники Nintendo рисовали море и зачем к GameCube подключали Game Boy Advance.
+
+В журнале 48 страниц. В отдельном **морском атласе** на 16 страницах — все 49 секторов Великого моря и семь планов подземелий. Карту можно распечатать на одном листе А3 или склеить из двух листов А4.
+
+<a href="https://michirose.github.io/kartridzh/03/"><img width="252" src="docs/03/open.svg" alt="Открыть выпуск № 03"></a>
+
+[Цветной выпуск](https://michirose.github.io/kartridzh/03/) · [Чёрно-белый выпуск](https://michirose.github.io/kartridzh/03/?bw) · [Все PDF № 03](https://github.com/MiChiRose/kartridzh/releases/tag/issue-03)
+
+<br clear="all">
+
 ## № 02 · Поймать их всех!
 
 <a href="https://michirose.github.io/kartridzh/02/"><img src="docs/02/front.png" width="186" align="right" alt="Обложка выпуска № 02"></a>
 
-Вышел второй номер «Картриджа»! Под одной обложкой сразу две игры для Game Boy Advance — **Pokémon FireRed и LeafGreen**.
+Под одной обложкой сразу две игры для Game Boy Advance — **Pokémon FireRed и LeafGreen**.
 
 Чем отличаются две версии? Как покемоны попали на наши телеэкраны? На 56 страницах мы путешествуем по Канто, вспоминаем историю приставки и листаем старую телепрограмму.
 
@@ -39,10 +55,11 @@
 
 | Номер | Читать онлайн | Приложение | Печать на А4 |
 | :--- | :--- | :--- | :--- |
+| [№ 03 · Ветер приключений](https://michirose.github.io/kartridzh/03/) | [48 страниц](https://michirose.github.io/kartridzh/03/read.html) | [Морской атлас](https://michirose.github.io/kartridzh/03/read.html#extra/1) | [12 + 4 листа](https://github.com/MiChiRose/kartridzh/releases/tag/issue-03) |
 | [№ 02 · Поймать их всех!](https://michirose.github.io/kartridzh/02/) | [56 страниц](https://michirose.github.io/kartridzh/02/read.html) | [Покедекс Канто](https://michirose.github.io/kartridzh/02/read.html#extra/1) | [14 + 5 листов](https://github.com/MiChiRose/kartridzh/releases/tag/issue-02) |
 | [№ 01 · Остров в кармане](https://michirose.github.io/kartridzh/01/) | [48 страниц](https://michirose.github.io/kartridzh/01/read.html) | [Атлас Кохолинта](https://michirose.github.io/kartridzh/01/read.html#extra/1) | [12 + 3 листа](https://github.com/MiChiRose/kartridzh/releases/tag/issue-01) |
 
-**Для чтения** открой журнал на сайте или скачай PDF формата А5. Оба номера можно читать без аккаунта GitHub.
+**Для чтения** открой журнал на сайте или скачай PDF формата А5. Все номера можно читать без аккаунта GitHub.
 
 **Для печати** выбери цветной или чёрно-белый комплект. В файлах с пометкой **BW** светлые фоны и контрастные кадры для лазерного принтера. Журнал и приложение уже разложены под скрепку. Печатай их отдельно на А4 с переворотом по короткой стороне, в масштабе 100 %, без режима «Буклет». Вкладыши печатай с одной стороны.
 
