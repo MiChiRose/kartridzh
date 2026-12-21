@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="60" viewBox="0 0 296 60">
+<title>Открыть архив «Картриджа»</title>
+<path fill="#ea403b" d="M13 6H288V13H296V52H288V60H13V52H6V13H13Z"/>
+<path fill="#17233b" d="M7 0H283V7H290V47H283V54H7V47H0V7H7Z"/>
+<path fill="#ffdb37" d="M10 4H280V11H286V43H280V50H10V43H4V11H10Z"/>
+<path fill="#fff2ac" d="M10 4H280V8H10Z"/>
+<g transform="translate(18 14) scale(2)">
+ <path fill="#17233b" d="M0 1H7V2H9V1H16V13H10V14H6V13H0Z"/>
+ <path fill="#fffcef" d="M1 2H6V3H7V12H6V11H1ZM9 3H10V2H15V11H10V12H9Z"/>
+ <path fill="#e94336" d="M2 3H6V6H2Z"/>
+ <path fill="#007777" d="M10 4H14V5H10ZM10 6H14V7H10ZM10 8H13V9H10ZM2 7H6V8H2ZM2 9H5V10H2Z"/>
+</g>
+<text x="147" y="34" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="19" font-weight="bold" fill="#17233b">Открыть архив</text>
+<path fill="#17233b" d="M244 17H250V21H254V25H258V29H254V33H250V37H244V33H248V29H252V25H248V21H244ZM256 17H262V21H266V25H270V29H266V33H262V37H256V33H260V29H264V25H260V21H256Z"/>
+</svg>
